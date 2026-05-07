@@ -22,4 +22,4 @@
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone [https://github.com/ВАШ_НИКНЕЙМ/fitgear-store.git](https://github.com/gojosatorukz/fitgear-store.git)
+   git clone [https://github.com/gojosatorukz/fitgear-store.git](https://github.com/gojosatorukz/fitgear-store.git)
