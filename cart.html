@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitGear - Корзина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">FITGEAR</a>
+            <nav class="nav">
+                <a href="cart.html" class="cart-link">
+                    Корзина (<span id="cart-count">0</span>)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Корзина заказа</h1>
+        <div class="cart-layout">
+            <div class="cart-items" id="cart-container"></div>
+            
+            <div class="checkout-section">
+                <h2>Оформить заказ</h2>
+                <form id="checkout-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <div class="total-price">Итого: $<span id="total-price">0.00</span></div>
+                    <button type="submit" class="checkout-btn">Перейти к оплате</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast-container"></div>
+    
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
